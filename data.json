@@ -1,0 +1,33 @@
+{
+    "chart_title": "Hours Playing Video Games Per Week",
+    "data_points": [
+        {
+            "label": "Monday",
+            "value": 2
+        },
+        {
+            "label": "Tuesday",
+            "value": 3
+        },
+        {
+            "label": "Wednesday",
+            "value": 1
+        },
+        {
+            "label": "Thursday",
+            "value": 4
+        },
+        {
+            "label": "Friday",
+            "value": 5
+        },
+        {
+            "label": "Saturday",
+            "value": 6
+        },
+        {
+            "label": "Sunday",
+            "value": 4
+        }
+    ]
+}
